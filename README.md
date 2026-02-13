@@ -1,1 +1,1 @@
-LOCAL VERSION - Megane
+RESOLVED - combined version (Megane)
